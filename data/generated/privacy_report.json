@@ -1,0 +1,9 @@
+{
+  "k_anonymity_level": 5,
+  "epsilon": 1.0,
+  "pii_masked": true,
+  "gdpr_compliant": true,
+  "hipaa_compliant": true,
+  "total_users": 500,
+  "total_events": 50000
+}

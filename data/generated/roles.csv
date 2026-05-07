@@ -1,0 +1,38 @@
+role_id,role_name,department,seniority_level
+ROLE-000,Backend Developer,Engineering,Mid
+ROLE-001,Frontend Developer,Engineering,Mid
+ROLE-002,DevOps Engineer,Engineering,Mid
+ROLE-003,QA Engineer,Engineering,Mid
+ROLE-004,Data Engineer,Engineering,Mid
+ROLE-005,ML Engineer,Engineering,Mid
+ROLE-006,Platform Engineer,Engineering,Mid
+ROLE-007,Financial Analyst,Finance,Mid
+ROLE-008,Accountant,Finance,Mid
+ROLE-009,Treasury Manager,Finance,Mid
+ROLE-010,Compliance Officer,Finance,Mid
+ROLE-011,HR Generalist,Human Resources,Mid
+ROLE-012,Recruiter,Human Resources,Mid
+ROLE-013,Compensation Analyst,Human Resources,Mid
+ROLE-014,HR Business Partner,Human Resources,Mid
+ROLE-015,Content Strategist,Marketing,Mid
+ROLE-016,SEO Specialist,Marketing,Mid
+ROLE-017,Campaign Manager,Marketing,Mid
+ROLE-018,Brand Analyst,Marketing,Mid
+ROLE-019,Account Executive,Sales,Mid
+ROLE-020,Sales Engineer,Sales,Mid
+ROLE-021,Business Development,Sales,Mid
+ROLE-022,Customer Success,Sales,Mid
+ROLE-023,Sys Admin,IT Operations,Mid
+ROLE-024,Network Engineer,IT Operations,Mid
+ROLE-025,DBA,IT Operations,Mid
+ROLE-026,Cloud Architect,IT Operations,Mid
+ROLE-027,Security Analyst,IT Operations,Mid
+ROLE-028,Corporate Counsel,Legal,Mid
+ROLE-029,Contract Manager,Legal,Mid
+ROLE-030,IP Specialist,Legal,Mid
+ROLE-031,CEO,Executive,Mid
+ROLE-032,CTO,Executive,Mid
+ROLE-033,CFO,Executive,Mid
+ROLE-034,CISO,Executive,Mid
+ROLE-035,VP Engineering,Executive,Mid
+ROLE-036,VP Sales,Executive,Mid

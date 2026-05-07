@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=1280"/>
+<title>PPT Background — Sentinel-Graph</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --neu-bg:      #e5e7eb;
+    --neu-light:   rgba(255,255,255,0.92);
+    --neu-dark:    rgb(153,161,175);
+    --accent:      #0369a1;
+    --accent-green:#10b981;
+    --panel-radius:16px;
+  }
+
+  html, body {
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* ── Canvas ── */
+  .canvas {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    background-color: var(--neu-bg);
+    background-image: radial-gradient(
+      ellipse 130% 120% at 50% 50%,
+      transparent 35%,
+      rgba(120,130,148,0.22) 100%
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 60px;
+    gap: 14px;
+  }
+
+  /* ── Decorative background ── */
+  .deco {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  .dot-grid {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(0,0,0,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+    background-position: 16px 16px;
+  }
+
+  /* Concentric arcs — bottom-right */
+  .arc {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(3,105,161,0.05);
+  }
+  .arc-1 { width: 400px;  height: 400px;  bottom: -140px; right: -140px; }
+  .arc-2 { width: 600px;  height: 600px;  bottom: -230px; right: -230px; }
+  .arc-3 { width: 820px;  height: 820px;  bottom: -330px; right: -330px; }
+  .arc-4 { width: 1040px; height: 1040px; bottom: -440px; right: -440px; }
+
+  /* Concentric arcs — top-left */
+  .arc-tl {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(3,105,161,0.03);
+  }
+  .arc-tl-1 { width: 340px; height: 340px; top: -120px; left: -120px; }
+  .arc-tl-2 { width: 560px; height: 560px; top: -210px; left: -210px; }
+  .arc-tl-3 { width: 760px; height: 760px; top: -300px; left: -300px; }
+
+  /* ── Protruding (raised) neumorphic panel ──
+     Light comes from top-left:
+     top-left shadow = white highlight
+     bottom-right shadow = dark shadow
+     No inset — purely raised                        */
+  .neu-panel {
+    background: var(--neu-bg);
+    border-radius: var(--panel-radius);
+    box-shadow:
+      -8px  -8px 18px var(--neu-light),
+       8px   8px 18px var(--neu-dark);
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+  }
+
+  /* ── Title bar ── */
+  .title-bar {
+    width: 1160px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    padding: 0 22px;
+  }
+
+  .title-accent-line {
+    width: 4px;
+    height: 32px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, var(--accent) 0%, var(--accent-green) 100%);
+    flex-shrink: 0;
+    box-shadow: 0 0 6px rgba(3,105,161,0.4);
+  }
+
+  /* decorative dots — right side of title bar */
+  .title-dots {
+    margin-left: auto;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .title-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+  }
+  .title-dot.d1 { background: var(--neu-bg); box-shadow: -2px -2px 4px rgba(255,255,255,0.9), 2px 2px 4px var(--neu-dark); }
+  .title-dot.d2 { background: var(--accent);       opacity: 0.35; }
+  .title-dot.d3 { background: var(--accent-green); opacity: 0.35; }
+
+  /* ── Body box ── */
+  .body-box {
+    width: 1160px;
+    height: 580px;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+
+  <!-- Background decorations -->
+  <div class="deco">
+    <div class="dot-grid"></div>
+    <div class="arc arc-1"></div>
+    <div class="arc arc-2"></div>
+    <div class="arc arc-3"></div>
+    <div class="arc arc-4"></div>
+    <div class="arc-tl arc-tl-1"></div>
+    <div class="arc-tl arc-tl-2"></div>
+    <div class="arc-tl arc-tl-3"></div>
+  </div>
+
+  <!-- Title bar -->
+  <div class="neu-panel title-bar">
+    <div class="title-accent-line"></div>
+    <div class="title-dots">
+      <div class="title-dot d1"></div>
+      <div class="title-dot d2"></div>
+      <div class="title-dot d3"></div>
+    </div>
+  </div>
+
+  <!-- Body box -->
+  <div class="neu-panel body-box"></div>
+
+</div>
+</body>
+</html>

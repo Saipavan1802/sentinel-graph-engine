@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentinel-Graph — Resume Bullets</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #e0e5ec;
+    --shadow-dark: #a3b1c6;
+    --shadow-light: #ffffff;
+    --text-primary: #2d3a4a;
+    --text-secondary: #6b7d93;
+    --accent: #4a7fa5;
+    --accent-light: #6fa3cc;
+    --accent-glow: rgba(74, 127, 165, 0.15);
+    --card-radius: 20px;
+    --tag-radius: 50px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    color: var(--text-primary);
+  }
+
+  /* ─── LAYOUT ─── */
+  .layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  /* ─── SIDEBAR ─── */
+  .sidebar {
+    padding: 48px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 24px;
+  }
+
+  .sidebar-logo .project-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+  }
+
+  .sidebar-logo .project-sub {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-top: 4px;
+  }
+
+  .sidebar-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--shadow-dark), transparent);
+    margin: 16px 0;
+    opacity: 0.5;
+  }
+
+  .sidebar-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+
+  .keyword-tag {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    border-radius: var(--tag-radius);
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    box-shadow:
+      3px 3px 7px var(--shadow-dark),
+      -3px -3px 7px var(--shadow-light);
+    user-select: none;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .keyword-tag::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--accent-glow), transparent);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    border-radius: inherit;
+  }
+
+  .keyword-tag:hover {
+    color: var(--accent);
+    box-shadow:
+      2px 2px 5px var(--shadow-dark),
+      -2px -2px 5px var(--shadow-light);
+  }
+
+  .keyword-tag:hover::before { opacity: 1; }
+
+  .keyword-tag.active {
+    color: var(--accent);
+    box-shadow:
+      inset 3px 3px 7px var(--shadow-dark),
+      inset -3px -3px 7px var(--shadow-light);
+  }
+
+  .keyword-tag.active::before { opacity: 1; }
+
+  .tag-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--shadow-dark);
+    flex-shrink: 0;
+    transition: background 0.25s ease, transform 0.25s ease;
+  }
+
+  .keyword-tag.active .tag-dot,
+  .keyword-tag:hover .tag-dot {
+    background: var(--accent);
+    transform: scale(1.3);
+  }
+
+  .tag-bullets {
+    margin-left: auto;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--shadow-dark);
+    transition: color 0.25s ease;
+  }
+
+  .keyword-tag.active .tag-bullets,
+  .keyword-tag:hover .tag-bullets { color: var(--accent-light); }
+
+  /* ─── MAIN CONTENT ─── */
+  .main {
+    padding: 48px 48px 48px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .main-header {
+    margin-bottom: 36px;
+  }
+
+  .main-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--text-primary);
+  }
+
+  .main-header h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .main-header p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  /* ─── BULLET CARDS ─── */
+  .cards-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .bullet-card {
+    border-radius: var(--card-radius);
+    padding: 28px 32px;
+    box-shadow:
+      8px 8px 20px var(--shadow-dark),
+      -8px -8px 20px var(--shadow-light);
+    transition: all 0.3s ease;
+    position: relative;
+    animation: slideIn 0.5s ease both;
+  }
+
+  .bullet-card:nth-child(1) { animation-delay: 0.1s; }
+  .bullet-card:nth-child(2) { animation-delay: 0.2s; }
+  .bullet-card:nth-child(3) { animation-delay: 0.3s; }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .bullet-card:hover {
+    box-shadow:
+      10px 10px 28px var(--shadow-dark),
+      -10px -10px 28px var(--shadow-light);
+    transform: translateY(-2px);
+  }
+
+  .bullet-card.highlighted {
+    box-shadow:
+      8px 8px 20px var(--shadow-dark),
+      -8px -8px 20px var(--shadow-light),
+      inset 0 0 0 2px rgba(74, 127, 165, 0.25);
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .card-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--shadow-dark);
+    letter-spacing: -1px;
+    transition: color 0.3s ease;
+  }
+
+  .bullet-card:hover .card-number,
+  .bullet-card.highlighted .card-number {
+    color: var(--accent-light);
+  }
+
+  .card-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .copy-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 50px;
+    background: var(--bg);
+    box-shadow:
+      3px 3px 8px var(--shadow-dark),
+      -3px -3px 8px var(--shadow-light);
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    transition: all 0.2s ease;
+  }
+
+  .copy-btn:hover {
+    color: var(--accent);
+    box-shadow:
+      2px 2px 5px var(--shadow-dark),
+      -2px -2px 5px var(--shadow-light);
+  }
+
+  .copy-btn:active {
+    box-shadow:
+      inset 3px 3px 7px var(--shadow-dark),
+      inset -3px -3px 7px var(--shadow-light);
+  }
+
+  .copy-btn.copied {
+    color: #4aaa7f;
+  }
+
+  .copy-icon { font-size: 13px; }
+
+  /* ─── BULLET TEXT ─── */
+  .bullet-text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: var(--text-primary);
+  }
+
+  .bullet-text::before {
+    content: '▸ ';
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .highlight-word {
+    background: linear-gradient(120deg, rgba(74,127,165,0.18) 0%, rgba(74,127,165,0.08) 100%);
+    border-radius: 4px;
+    padding: 1px 3px;
+    font-weight: 700;
+    color: var(--accent);
+    transition: all 0.3s ease;
+  }
+
+  /* ─── KEYWORD CHIPS ON CARD ─── */
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+  }
+
+  .card-chip {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    padding: 4px 12px;
+    border-radius: 50px;
+    box-shadow:
+      2px 2px 5px var(--shadow-dark),
+      -2px -2px 5px var(--shadow-light);
+    transition: all 0.2s ease;
+  }
+
+  .card-chip.chip-active {
+    color: var(--accent);
+    box-shadow:
+      inset 2px 2px 5px var(--shadow-dark),
+      inset -2px -2px 5px var(--shadow-light);
+  }
+
+  /* ─── METRICS ROW ─── */
+  .metrics-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+
+  .metric-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 18px;
+    border-radius: 14px;
+    box-shadow:
+      inset 3px 3px 7px var(--shadow-dark),
+      inset -3px -3px 7px var(--shadow-light);
+    min-width: 80px;
+  }
+
+  .metric-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .metric-label {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-top: 3px;
+    text-align: center;
+  }
+
+  /* ─── TOAST ─── */
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    background: var(--bg);
+    box-shadow:
+      8px 8px 20px var(--shadow-dark),
+      -8px -8px 20px var(--shadow-light);
+    border-radius: 50px;
+    padding: 12px 24px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #4aaa7f;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transform: translateY(80px);
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(.34,1.56,.64,1);
+    pointer-events: none;
+    z-index: 100;
+  }
+
+  .toast.show {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  /* ─── SCROLLBAR ─── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb {
+    background: var(--shadow-dark);
+    border-radius: 3px;
+  }
+
+  @media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar { height: auto; position: relative; padding: 32px 20px 16px; }
+    .main { padding: 16px 20px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ─── SIDEBAR ─── -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="project-name">Sentinel‑Graph</div>
+      <div class="project-sub">Resume Bullets · TMRW JD</div>
+    </div>
+
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-label">Resume Keywords</div>
+
+    <div class="keyword-tag active" data-key="fullstack" onclick="filterTag(this, 'fullstack')">
+      <span class="tag-dot"></span>
+      Full Stack Development
+      <span class="tag-bullets">B1</span>
+    </div>
+
+    <div class="keyword-tag" data-key="api" onclick="filterTag(this, 'api')">
+      <span class="tag-dot"></span>
+      REST API Design
+      <span class="tag-bullets">B2</span>
+    </div>
+
+    <div class="keyword-tag" data-key="ml" onclick="filterTag(this, 'ml')">
+      <span class="tag-dot"></span>
+      Machine Learning / AI
+      <span class="tag-bullets">B2</span>
+    </div>
+
+    <div class="keyword-tag" data-key="perf" onclick="filterTag(this, 'perf')">
+      <span class="tag-dot"></span>
+      Performance Optimization
+      <span class="tag-bullets">B3</span>
+    </div>
+
+    <div class="keyword-tag" data-key="privacy" onclick="filterTag(this, 'privacy')">
+      <span class="tag-dot"></span>
+      Data Privacy & Security
+      <span class="tag-bullets">B3</span>
+    </div>
+
+    <div class="keyword-tag" data-key="realtime" onclick="filterTag(this, 'realtime')">
+      <span class="tag-dot"></span>
+      Real-time Systems
+      <span class="tag-bullets">B1</span>
+    </div>
+
+    <div class="keyword-tag" data-key="scalability" onclick="filterTag(this, 'scalability')">
+      <span class="tag-dot"></span>
+      Scalability & Systems
+      <span class="tag-bullets">B3</span>
+    </div>
+
+    <div class="keyword-tag" data-key="frontend" onclick="filterTag(this, 'frontend')">
+      <span class="tag-dot"></span>
+      Frontend Engineering
+      <span class="tag-bullets">B1</span>
+    </div>
+
+    <div class="keyword-tag" data-key="python" onclick="filterTag(this, 'python')">
+      <span class="tag-dot"></span>
+      Python / Backend
+      <span class="tag-bullets">B1</span>
+    </div>
+
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-label">Click to highlight</div>
+  </aside>
+
+  <!-- ─── MAIN ─── -->
+  <main class="main">
+    <div class="main-header">
+      <h1>Project <em>Highlights</em></h1>
+      <p>3 tailored bullets · Click keywords to highlight · Copy with one click</p>
+    </div>
+
+    <div class="cards-stack">
+
+      <!-- BULLET 1 -->
+      <div class="bullet-card" id="card-1"
+        data-tags="fullstack,frontend,realtime,python">
+        <div class="card-header">
+          <span class="card-number">01</span>
+          <div class="card-actions">
+            <button class="copy-btn" onclick="copyBullet(this, 1)">
+              <span class="copy-icon">⎘</span> Copy
+            </button>
+          </div>
+        </div>
+        <p class="bullet-text" id="bullet-1">
+          Built a <span class="kw fullstack frontend">full-stack</span> identity threat detection system with a
+          <span class="kw python">Python/FastAPI</span>
+          <span class="kw api">REST backend</span> and a
+          <span class="kw frontend">responsive single-page dashboard</span>
+          (HTML, Tailwind CSS, D3 SVG), serving
+          <span class="kw realtime">real-time risk scores</span> across
+          <span class="kw scalability realtime">50K+ login events</span> at
+          <span class="kw perf realtime">&lt;15ms latency</span>.
+        </p>
+        <div class="metrics-row">
+          <div class="metric-pill">
+            <div class="metric-value">50K+</div>
+            <div class="metric-label">Events</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">&lt;15ms</div>
+            <div class="metric-label">Latency</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">2</div>
+            <div class="metric-label">Layers</div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="card-chip" data-chip="fullstack">Full Stack</span>
+          <span class="card-chip" data-chip="python">Python</span>
+          <span class="card-chip" data-chip="api">FastAPI</span>
+          <span class="card-chip" data-chip="frontend">React-style SPA</span>
+          <span class="card-chip" data-chip="realtime">Real-time</span>
+        </div>
+      </div>
+
+      <!-- BULLET 2 -->
+      <div class="bullet-card" id="card-2"
+        data-tags="api,ml">
+        <div class="card-header">
+          <span class="card-number">02</span>
+          <div class="card-actions">
+            <button class="copy-btn" onclick="copyBullet(this, 2)">
+              <span class="copy-icon">⎘</span> Copy
+            </button>
+          </div>
+        </div>
+        <p class="bullet-text" id="bullet-2">
+          Designed and exposed
+          <span class="kw api">RESTful APIs</span> for a
+          <span class="kw ml">graph ML scoring engine</span>
+          (PyTorch Geometric, GraphSAGE) with five
+          <span class="kw ml">weighted behavioral signals</span>, achieving
+          <span class="kw ml perf">0.993 AUC-ROC</span> and
+          <span class="kw ml">85.5% threat detection rate</span> —
+          a <span class="kw perf ml">4× reduction in false positives</span> vs. baseline models.
+        </p>
+        <div class="metrics-row">
+          <div class="metric-pill">
+            <div class="metric-value">0.993</div>
+            <div class="metric-label">AUC-ROC</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">85.5%</div>
+            <div class="metric-label">Detection</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">4×</div>
+            <div class="metric-label">Fewer FP</div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="card-chip" data-chip="api">REST API</span>
+          <span class="card-chip" data-chip="ml">Graph ML</span>
+          <span class="card-chip" data-chip="ml">PyTorch Geometric</span>
+          <span class="card-chip" data-chip="ml">GraphSAGE</span>
+          <span class="card-chip" data-chip="perf">AUC-ROC</span>
+        </div>
+      </div>
+
+      <!-- BULLET 3 -->
+      <div class="bullet-card" id="card-3"
+        data-tags="perf,privacy,scalability">
+        <div class="card-header">
+          <span class="card-number">03</span>
+          <div class="card-actions">
+            <button class="copy-btn" onclick="copyBullet(this, 3)">
+              <span class="copy-icon">⎘</span> Copy
+            </button>
+          </div>
+        </div>
+        <p class="bullet-text" id="bullet-3">
+          Optimized backend pipeline for
+          <span class="kw perf scalability">speed and scalability</span>, integrating
+          <span class="kw ml">Isolation Forest anomaly scoring</span> and
+          <span class="kw ml">UMAP embeddings</span> with
+          <span class="kw privacy">differential privacy (ε=1.0)</span> to process
+          <span class="kw realtime">adaptive decisions</span>
+          (Allow / MFA / Block) for
+          <span class="kw scalability">500 concurrent users</span> with
+          <span class="kw perf realtime">sub-second response times</span>.
+        </p>
+        <div class="metrics-row">
+          <div class="metric-pill">
+            <div class="metric-value">500</div>
+            <div class="metric-label">Users</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">ε=1.0</div>
+            <div class="metric-label">Privacy</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-value">&lt;1s</div>
+            <div class="metric-label">Response</div>
+          </div>
+        </div>
+        <div class="card-tags">
+          <span class="card-chip" data-chip="perf">Performance</span>
+          <span class="card-chip" data-chip="privacy">Differential Privacy</span>
+          <span class="card-chip" data-chip="ml">UMAP</span>
+          <span class="card-chip" data-chip="scalability">Scalability</span>
+          <span class="card-chip" data-chip="ml">Isolation Forest</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ Copied to clipboard</div>
+
+<script>
+  const RAW_BULLETS = [
+    `Built a full-stack identity threat detection system with a Python/FastAPI REST backend and a responsive single-page dashboard (HTML, Tailwind CSS, D3 SVG), serving real-time risk scores across 50K+ login events at <15ms latency.`,
+    `Designed and exposed RESTful APIs for a graph ML scoring engine (PyTorch Geometric, GraphSAGE) with five weighted behavioral signals, achieving 0.993 AUC-ROC and 85.5% threat detection rate — a 4x reduction in false positives vs. baseline models.`,
+    `Optimized backend pipeline for speed and scalability, integrating Isolation Forest anomaly scoring and UMAP embeddings with differential privacy (ε=1.0) to process adaptive decisions (Allow / MFA / Block) for 500 concurrent users with sub-second response times.`
+  ];
+
+  let activeKey = 'fullstack';
+
+  function filterTag(el, key) {
+    // toggle sidebar tags
+    document.querySelectorAll('.keyword-tag').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    activeKey = key;
+
+    // highlight cards
+    document.querySelectorAll('.bullet-card').forEach(card => {
+      const tags = card.dataset.tags.split(',');
+      if (tags.includes(key)) {
+        card.classList.add('highlighted');
+      } else {
+        card.classList.remove('highlighted');
+      }
+    });
+
+    // highlight words
+    document.querySelectorAll('.kw').forEach(span => {
+      if (span.classList.contains(key)) {
+        span.classList.add('highlight-word');
+      } else {
+        span.classList.remove('highlight-word');
+      }
+    });
+
+    // chip states
+    document.querySelectorAll('.card-chip').forEach(chip => {
+      if (chip.dataset.chip === key) {
+        chip.classList.add('chip-active');
+      } else {
+        chip.classList.remove('chip-active');
+      }
+    });
+  }
+
+  function copyBullet(btn, num) {
+    navigator.clipboard.writeText(RAW_BULLETS[num - 1]).then(() => {
+      btn.classList.add('copied');
+      btn.innerHTML = '<span class="copy-icon">✓</span> Copied';
+      showToast();
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.innerHTML = '<span class="copy-icon">⎘</span> Copy';
+      }, 2000);
+    });
+  }
+
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // init: trigger the default active tag
+  document.addEventListener('DOMContentLoaded', () => {
+    filterTag(document.querySelector('.keyword-tag[data-key="fullstack"]'), 'fullstack');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+user_id,first_name,last_name,department,seniority,office_city,office_lat,office_lon,hire_date,is_active
+USR-0000,Kunal,Pillai,IT Operations,Mid,London,51.5074,-0.1278,2023-11-17,True
+USR-0001,Claire,Mueller,Sales,Junior,New York,40.7128,-74.006,2024-09-05,True
+USR-0002,Neha,Nakamura,IT Operations,Senior,New York,40.7128,-74.006,2018-11-17,True
+USR-0003,Jessica,Nakamura,Human Resources,Mid,Mumbai,19.076,72.8777,2024-05-05,True
+USR-0004,Pierre,Pillai,Sales,Senior,New York,40.7128,-74.006,2021-01-13,True
+USR-0005,Jaya,Sharma,Engineering,Mid,São Paulo,-23.5505,-46.6333,2018-06-09,True
+USR-0006,Jessica,Davis,IT Operations,Mid,Bangalore,12.9716,77.5946,2023-03-11,True
+USR-0007,James,Lee,Finance,Director,London,51.5074,-0.1278,2024-02-11,True
+USR-0008,Ali,Hernandez,IT Operations,Junior,London,51.5074,-0.1278,2021-03-12,True
+USR-0009,Wei,Bernard,Engineering,Junior,Singapore,1.3521,103.8198,2022-09-04,True
+USR-0010,Jaya,Moore,Sales,Director,London,51.5074,-0.1278,2020-03-25,True
+USR-0011,Claire,Shah,Finance,Mid,Singapore,1.3521,103.8198,2019-04-19,True
+USR-0012,Lakshmi,Garcia,Engineering,Mid,Mumbai,19.076,72.8777,2019-07-22,True
+USR-0013,Raj,Kumar,Sales,Mid,Bangalore,12.9716,77.5946,2023-09-13,True
+USR-0014,Fatima,Gupta,Sales,Junior,Singapore,1.3521,103.8198,2023-09-12,True
+USR-0015,Manish,Iyer,IT Operations,Mid,São Paulo,-23.5505,-46.6333,2019-12-22,True
+USR-0016,William,Williams,Sales,Junior,Singapore,1.3521,103.8198,2019-05-15,True
+USR-0017,Wei,Mueller,Engineering,Senior,Singapore,1.3521,103.8198,2022-07-21,True
+USR-0018,Naina,Agarwal,Sales,Senior,New York,40.7128,-74.006,2021-02-21,True
+USR-0019,Riya,Agarwal,Marketing,Junior,Mumbai,19.076,72.8777,2018-10-14,True
+USR-0020,William,Reddy,Sales,Mid,São Paulo,-23.5505,-46.6333,2021-11-14,True
+USR-0021,William,Mishra,IT Operations,Mid,New York,40.7128,-74.006,2021-10-15,True
+USR-0022,Ashley,Garcia,Marketing,Junior,New York,40.7128,-74.006,2018-03-19,True
+USR-0023,Naina,Nair,Human Resources,Junior,Mumbai,19.076,72.8777,2020-10-18,True
+USR-0024,Arjun,Shah,IT Operations,Junior,Singapore,1.3521,103.8198,2018-05-26,True
+USR-0025,James,Chen,Engineering,Junior,London,51.5074,-0.1278,2022-07-13,True
+USR-0026,Pierre,Bernard,Marketing,Senior,São Paulo,-23.5505,-46.6333,2022-07-19,True
+USR-0027,Raj,Bernard,Finance,Senior,Mumbai,19.076,72.8777,2019-02-22,True
+USR-0028,William,Wang,Engineering,Junior,Singapore,1.3521,103.8198,2022-12-11,True
+USR-0029,Michael,Williams,Human Resources,Junior,São Paulo,-23.5505,-46.6333,2021-06-06,True
+USR-0030,Rahul,Pillai,Engineering,Senior,London,51.5074,-0.1278,2021-01-20,True
+USR-0031,Ashley,Rodriguez,Finance,Junior,Singapore,1.3521,103.8198,2022-04-25,True
+USR-0032,Tara,Verma,Finance,Junior,London,51.5074,-0.1278,2018-10-23,True
+USR-0033,Neha,Mueller,Legal,Lead,London,51.5074,-0.1278,2022-10-16,True
+USR-0034,Dev,Shah,Engineering,Director,Mumbai,19.076,72.8777,2023-05-01,True
+USR-0035,Eva,Malhotra,Sales,Mid,Singapore,1.3521,103.8198,2019-11-12,True
+USR-0036,Kenji,Bhat,Engineering,Lead,Bangalore,12.9716,77.5946,2021-02-13,True
+USR-0037,Tara,Wang,Engineering,Junior,Singapore,1.3521,103.8198,2021-12-19,True
+USR-0038,Jennifer,Chen,Engineering,Lead,Bangalore,12.9716,77.5946,2023-03-12,True
+USR-0039,Siddharth,Moore,Sales,Mid,Mumbai,19.076,72.8777,2022-04-18,True
+USR-0040,Ali,Moore,Marketing,Mid,New York,40.7128,-74.006,2018-07-31,True
+USR-0041,Amit,Anderson,Finance,Junior,Mumbai,19.076,72.8777,2021-05-19,True
+USR-0042,Robert,Reddy,Finance,Junior,Singapore,1.3521,103.8198,2018-09-16,True
+USR-0043,Neha,Mueller,Marketing,Junior,Mumbai,19.076,72.8777,2024-05-01,True
+USR-0044,Tara,Hernandez,Marketing,Junior,New York,40.7128,-74.006,2022-01-17,True
+USR-0045,Kunal,Tanaka,Engineering,Director,London,51.5074,-0.1278,2021-04-20,True
+USR-0046,Eva,Mehta,IT Operations,Junior,Mumbai,19.076,72.8777,2021-05-01,True
+USR-0047,Suresh,Lee,Human Resources,Lead,Bangalore,12.9716,77.5946,2021-11-30,True
+USR-0048,Meera,Nakamura,Human Resources,Junior,São Paulo,-23.5505,-46.6333,2020-04-08,True
+USR-0049,Emily,Davis,Human Resources,Mid,Mumbai,19.076,72.8777,2018-02-24,True
+USR-0050,Eva,Patel,IT Operations,Lead,New York,40.7128,-74.006,2018-12-17,True
+USR-0051,Priya,Davis,Marketing,Junior,New York,40.7128,-74.006,2022-08-08,True
+USR-0052,Lakshmi,Brown,Engineering,Senior,Singapore,1.3521,103.8198,2022-12-23,True
+USR-0053,Hans,Williams,IT Operations,Junior,New York,40.7128,-74.006,2024-04-09,True
+USR-0054,Omar,Martin,Engineering,Junior,Bangalore,12.9716,77.5946,2021-10-19,True
+USR-0055,Michael,Wang,Finance,Senior,London,51.5074,-0.1278,2023-07-14,True
+USR-0056,Akash,Pillai,Engineering,Director,New York,40.7128,-74.006,2019-12-29,True
+USR-0057,Kenji,Mehta,Human Resources,Junior,São Paulo,-23.5505,-46.6333,2024-05-29,True
+USR-0058,Aarav,Hernandez,Engineering,Junior,Mumbai,19.076,72.8777,2020-12-23,True
+USR-0059,James,Rao,Executive,Lead,Bangalore,12.9716,77.5946,2023-02-15,True
+USR-0060,Riya,Martinez,IT Operations,Lead,Bangalore,12.9716,77.5946,2021-07-21,True
+USR-0061,Varun,Mueller,Engineering,Senior,London,51.5074,-0.1278,2022-07-13,True
+USR-0062,Raj,Wang,Finance,Junior,Singapore,1.3521,103.8198,2023-02-10,True
+USR-0063,Layla,Johnson,Engineering,Lead,São Paulo,-23.5505,-46.6333,2019-08-26,True
+USR-0064,Sarah,Bhat,Engineering,Senior,São Paulo,-23.5505,-46.6333,2019-01-19,True
+USR-0065,Varun,Garcia,Engineering,Mid,Singapore,1.3521,103.8198,2023-12-27,True
+USR-0066,Hans,Lee,Engineering,Junior,São Paulo,-23.5505,-46.6333,2023-04-28,True
+USR-0067,Eva,Verma,Legal,Mid,London,51.5074,-0.1278,2018-12-26,True
+USR-0068,Jessica,Chakraborty,Engineering,Junior,Mumbai,19.076,72.8777,2018-11-26,True
+USR-0069,Jessica,Davis,Sales,Junior,Mumbai,19.076,72.8777,2021-06-19,True
+USR-0070,Akash,Martin,Sales,Mid,London,51.5074,-0.1278,2019-05-15,True
+USR-0071,Ashley,Johnson,IT Operations,Senior,Bangalore,12.9716,77.5946,2023-01-22,True
+USR-0072,Kenji,Jones,Engineering,Junior,New York,40.7128,-74.006,2024-05-07,True
+USR-0073,Pooja,Iyer,Finance,Junior,Bangalore,12.9716,77.5946,2021-05-06,True
+USR-0074,Jaya,Thomas,Sales,Director,New York,40.7128,-74.006,2019-12-18,True
+USR-0075,Maria,Wang,Legal,Junior,New York,40.7128,-74.006,2021-10-19,True
+USR-0076,Meera,Verma,Sales,Junior,Singapore,1.3521,103.8198,2018-12-17,True
+USR-0077,Ananya,Agarwal,Finance,Director,Bangalore,12.9716,77.5946,2022-01-30,True
+USR-0078,Suresh,Martin,Legal,Senior,London,51.5074,-0.1278,2021-03-14,True
+USR-0079,Eva,Fischer,IT Operations,Junior,New York,40.7128,-74.006,2018-09-30,True
+USR-0080,Rohan,Chakraborty,IT Operations,Senior,London,51.5074,-0.1278,2019-08-05,True
+USR-0081,James,Iyer,Marketing,Mid,São Paulo,-23.5505,-46.6333,2023-12-10,True
+USR-0082,Wei,Fischer,Marketing,Mid,Bangalore,12.9716,77.5946,2020-07-24,True
+USR-0083,Divya,Pillai,Finance,Senior,São Paulo,-23.5505,-46.6333,2023-12-09,True
+USR-0084,Yuki,Smith,Human Resources,Junior,Mumbai,19.076,72.8777,2019-08-15,True
+USR-0085,Manish,Mishra,Sales,Senior,São Paulo,-23.5505,-46.6333,2018-09-21,True
+USR-0086,David,Davis,Engineering,Mid,London,51.5074,-0.1278,2019-01-01,True
+USR-0087,Maria,Mueller,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2018-12-26,True
+USR-0088,Aditya,Johnson,IT Operations,Junior,Bangalore,12.9716,77.5946,2019-12-13,True
+USR-0089,Divya,Nakamura,Engineering,Junior,New York,40.7128,-74.006,2018-02-22,True
+USR-0090,Amit,Anderson,Engineering,Junior,Singapore,1.3521,103.8198,2018-05-14,True
+USR-0091,Divya,Kumar,Marketing,Senior,Singapore,1.3521,103.8198,2020-09-11,True
+USR-0092,Jaya,Kumar,Engineering,Mid,Singapore,1.3521,103.8198,2023-12-28,True
+USR-0093,Neha,Martinez,IT Operations,Junior,London,51.5074,-0.1278,2019-03-30,True
+USR-0094,Nikhil,Tanaka,Engineering,Junior,New York,40.7128,-74.006,2021-11-29,True
+USR-0095,Rahul,Verma,Finance,Junior,Bangalore,12.9716,77.5946,2020-07-23,True
+USR-0096,Nikhil,Rodriguez,Marketing,Junior,Bangalore,12.9716,77.5946,2023-09-15,True
+USR-0097,Gaurav,Smith,Engineering,Lead,Singapore,1.3521,103.8198,2018-09-05,True
+USR-0098,David,Das,IT Operations,Lead,Mumbai,19.076,72.8777,2024-09-14,True
+USR-0099,Varun,Mehta,IT Operations,Senior,New York,40.7128,-74.006,2022-05-26,True
+USR-0100,Akash,Chakraborty,IT Operations,Junior,Singapore,1.3521,103.8198,2021-09-02,True
+USR-0101,Deepak,Brown,Human Resources,Lead,São Paulo,-23.5505,-46.6333,2021-03-02,True
+USR-0102,Divya,Jones,Finance,Mid,Mumbai,19.076,72.8777,2019-10-29,True
+USR-0103,Pooja,Chakraborty,Engineering,Mid,Bangalore,12.9716,77.5946,2020-11-08,True
+USR-0104,Aarav,Pillai,Engineering,Mid,New York,40.7128,-74.006,2020-07-04,True
+USR-0105,Sakshi,Wang,Finance,Mid,Mumbai,19.076,72.8777,2022-09-11,True
+USR-0106,Fatima,Martin,Engineering,Lead,Singapore,1.3521,103.8198,2024-04-09,True
+USR-0107,Chen,Bernard,Human Resources,Junior,London,51.5074,-0.1278,2021-08-31,True
+USR-0108,Siddharth,Iyer,IT Operations,Senior,Mumbai,19.076,72.8777,2023-07-04,True
+USR-0109,Siddharth,Williams,Marketing,Mid,Bangalore,12.9716,77.5946,2019-12-22,True
+USR-0110,Sarah,Reddy,Sales,Junior,New York,40.7128,-74.006,2022-10-03,True
+USR-0111,Lakshmi,Joshi,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2022-03-16,True
+USR-0112,Ali,Jones,Engineering,Senior,New York,40.7128,-74.006,2018-07-31,True
+USR-0113,Ananya,Williams,Legal,Junior,São Paulo,-23.5505,-46.6333,2024-07-25,True
+USR-0114,Siddharth,Agarwal,IT Operations,Mid,London,51.5074,-0.1278,2023-05-11,True
+USR-0115,Gaurav,Verma,IT Operations,Lead,Bangalore,12.9716,77.5946,2019-09-26,True
+USR-0116,Fatima,Martin,Marketing,Junior,New York,40.7128,-74.006,2022-03-21,True
+USR-0117,Aarav,Dupont,Engineering,Mid,Bangalore,12.9716,77.5946,2021-12-02,True
+USR-0118,Dev,Martin,Human Resources,Mid,Singapore,1.3521,103.8198,2023-03-25,True
+USR-0119,Raj,Taylor,IT Operations,Mid,Mumbai,19.076,72.8777,2022-02-07,True
+USR-0120,Siddharth,Verma,Legal,Junior,Singapore,1.3521,103.8198,2018-10-20,True
+USR-0121,Siddharth,Nair,Engineering,Senior,Singapore,1.3521,103.8198,2020-11-12,True
+USR-0122,Robert,Das,IT Operations,Senior,Singapore,1.3521,103.8198,2020-04-14,True
+USR-0123,David,Garcia,IT Operations,Senior,New York,40.7128,-74.006,2019-11-08,True
+USR-0124,Maria,Shah,Finance,Junior,Mumbai,19.076,72.8777,2019-01-30,True
+USR-0125,Pallavi,Hernandez,Engineering,Lead,New York,40.7128,-74.006,2020-12-30,True
+USR-0126,Layla,Anderson,Finance,Senior,Mumbai,19.076,72.8777,2021-10-14,True
+USR-0127,Tara,Mehta,Legal,Senior,New York,40.7128,-74.006,2021-04-13,True
+USR-0128,Lakshmi,Rodriguez,Finance,Director,Bangalore,12.9716,77.5946,2022-11-30,True
+USR-0129,Manish,Bernard,Legal,Junior,Mumbai,19.076,72.8777,2023-10-28,True
+USR-0130,Jennifer,Nair,Sales,Junior,London,51.5074,-0.1278,2022-01-10,True
+USR-0131,Meera,Thomas,Sales,Junior,Bangalore,12.9716,77.5946,2021-02-09,True
+USR-0132,Yuki,Tanaka,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2021-02-20,True
+USR-0133,Isha,Shah,Human Resources,Junior,New York,40.7128,-74.006,2024-04-15,True
+USR-0134,Sarah,Rodriguez,IT Operations,Junior,London,51.5074,-0.1278,2024-10-28,True
+USR-0135,Maria,Agarwal,IT Operations,Junior,Singapore,1.3521,103.8198,2023-09-24,True
+USR-0136,Akash,Jones,Engineering,Director,Bangalore,12.9716,77.5946,2022-07-23,True
+USR-0137,David,Mishra,Sales,Junior,Singapore,1.3521,103.8198,2024-02-21,True
+USR-0138,Meera,Rao,Engineering,Junior,London,51.5074,-0.1278,2018-12-24,True
+USR-0139,Varun,Rao,IT Operations,Junior,Bangalore,12.9716,77.5946,2024-03-26,True
+USR-0140,Harsh,Verma,Sales,Junior,Bangalore,12.9716,77.5946,2018-01-14,True
+USR-0141,Maria,Kim,Engineering,Mid,São Paulo,-23.5505,-46.6333,2023-06-27,True
+USR-0142,Sneha,Reddy,Engineering,Senior,Mumbai,19.076,72.8777,2018-05-24,True
+USR-0143,Gaurav,Rao,IT Operations,Lead,Bangalore,12.9716,77.5946,2023-04-15,True
+USR-0144,Gaurav,Bernard,Sales,Senior,London,51.5074,-0.1278,2018-04-11,True
+USR-0145,Kenji,Iyer,Engineering,Junior,Singapore,1.3521,103.8198,2021-06-15,True
+USR-0146,Kenji,Joshi,Sales,Mid,Bangalore,12.9716,77.5946,2023-10-29,True
+USR-0147,Tanvi,Mueller,Engineering,Senior,Bangalore,12.9716,77.5946,2019-04-28,True
+USR-0148,Michael,Gupta,Engineering,Senior,New York,40.7128,-74.006,2024-09-16,True
+USR-0149,Jennifer,Mehta,Marketing,Junior,Bangalore,12.9716,77.5946,2022-03-21,True
+USR-0150,Wei,Mishra,Engineering,Lead,London,51.5074,-0.1278,2022-11-09,True
+USR-0151,Eva,Nakamura,Engineering,Junior,Singapore,1.3521,103.8198,2019-04-04,True
+USR-0152,Shruti,Dupont,Executive,Mid,New York,40.7128,-74.006,2023-05-15,True
+USR-0153,Hans,Chakraborty,Sales,Mid,London,51.5074,-0.1278,2018-12-29,True
+USR-0154,Sakshi,Bhat,Legal,Junior,London,51.5074,-0.1278,2021-12-16,True
+USR-0155,Claire,Anderson,Sales,Mid,London,51.5074,-0.1278,2024-06-09,True
+USR-0156,Wei,Chen,Engineering,Mid,Singapore,1.3521,103.8198,2020-10-07,True
+USR-0157,Ali,Garcia,Human Resources,Junior,São Paulo,-23.5505,-46.6333,2018-12-02,True
+USR-0158,Kenji,Fischer,Engineering,Junior,New York,40.7128,-74.006,2020-12-05,True
+USR-0159,Neha,Thomas,Marketing,Mid,São Paulo,-23.5505,-46.6333,2020-10-26,True
+USR-0160,James,Mueller,Finance,Junior,São Paulo,-23.5505,-46.6333,2022-01-10,True
+USR-0161,Shruti,Reddy,Engineering,Junior,Mumbai,19.076,72.8777,2020-11-12,True
+USR-0162,James,Rodriguez,Human Resources,Junior,Bangalore,12.9716,77.5946,2021-12-02,True
+USR-0163,Suresh,Martinez,Marketing,Senior,New York,40.7128,-74.006,2022-06-08,True
+USR-0164,Rahul,Mishra,Sales,Junior,Mumbai,19.076,72.8777,2023-05-23,True
+USR-0165,Karan,Nair,Marketing,Mid,New York,40.7128,-74.006,2022-04-15,True
+USR-0166,Fatima,Shah,Finance,Mid,Singapore,1.3521,103.8198,2023-01-16,True
+USR-0167,Shruti,Kim,IT Operations,Lead,São Paulo,-23.5505,-46.6333,2021-06-13,True
+USR-0168,Layla,Agarwal,Human Resources,Senior,Mumbai,19.076,72.8777,2020-02-26,True
+USR-0169,Michael,Thomas,IT Operations,Mid,Bangalore,12.9716,77.5946,2018-10-17,True
+USR-0170,Akash,Moore,Engineering,Senior,Singapore,1.3521,103.8198,2018-05-19,True
+USR-0171,Aditya,Jones,Engineering,Junior,London,51.5074,-0.1278,2019-03-09,True
+USR-0172,Claire,Kim,Engineering,Senior,São Paulo,-23.5505,-46.6333,2018-02-06,True
+USR-0173,Rahul,Anderson,IT Operations,Lead,London,51.5074,-0.1278,2020-07-19,True
+USR-0174,Neha,Davis,Engineering,Mid,Singapore,1.3521,103.8198,2018-10-27,True
+USR-0175,Rohan,Moore,Finance,Director,Bangalore,12.9716,77.5946,2024-10-24,True
+USR-0176,Neha,Reddy,IT Operations,Junior,Singapore,1.3521,103.8198,2022-09-16,True
+USR-0177,Siddharth,Bernard,Sales,Mid,São Paulo,-23.5505,-46.6333,2022-05-22,True
+USR-0178,Meera,Nair,Engineering,Junior,Singapore,1.3521,103.8198,2021-08-05,True
+USR-0179,David,Williams,Engineering,Junior,London,51.5074,-0.1278,2023-09-22,True
+USR-0180,Suresh,Martinez,Executive,Mid,Mumbai,19.076,72.8777,2023-09-29,True
+USR-0181,Maria,Nair,Executive,Junior,New York,40.7128,-74.006,2021-01-25,True
+USR-0182,Isha,Malhotra,Finance,Junior,São Paulo,-23.5505,-46.6333,2023-03-04,True
+USR-0183,Ali,Das,Finance,Mid,São Paulo,-23.5505,-46.6333,2019-01-12,True
+USR-0184,Shruti,Mishra,Engineering,Lead,São Paulo,-23.5505,-46.6333,2018-04-22,True
+USR-0185,Hans,Mishra,Engineering,Junior,Mumbai,19.076,72.8777,2021-05-10,True
+USR-0186,Claire,Verma,Marketing,Mid,Bangalore,12.9716,77.5946,2018-07-30,True
+USR-0187,David,Mehta,Engineering,Senior,São Paulo,-23.5505,-46.6333,2022-05-13,True
+USR-0188,Varun,Chen,Sales,Senior,Singapore,1.3521,103.8198,2023-03-23,True
+USR-0189,Siddharth,Chakraborty,Engineering,Mid,Singapore,1.3521,103.8198,2021-09-10,True
+USR-0190,William,Verma,Finance,Senior,Mumbai,19.076,72.8777,2021-04-21,True
+USR-0191,Jaya,Mehta,IT Operations,Lead,London,51.5074,-0.1278,2021-06-15,True
+USR-0192,Jessica,Verma,IT Operations,Mid,Bangalore,12.9716,77.5946,2023-10-27,True
+USR-0193,Divya,Rodriguez,Finance,Mid,São Paulo,-23.5505,-46.6333,2021-08-21,True
+USR-0194,Riya,Malhotra,Engineering,Mid,São Paulo,-23.5505,-46.6333,2024-04-12,True
+USR-0195,Rahul,Smith,Sales,Junior,Bangalore,12.9716,77.5946,2020-04-27,True
+USR-0196,Karan,Smith,Engineering,Junior,New York,40.7128,-74.006,2024-05-07,True
+USR-0197,Hans,Kumar,Human Resources,Junior,Bangalore,12.9716,77.5946,2022-02-05,True
+USR-0198,Ananya,Mehta,Engineering,Junior,Mumbai,19.076,72.8777,2022-10-24,True
+USR-0199,Chen,Hernandez,Sales,Director,Singapore,1.3521,103.8198,2022-03-31,True
+USR-0200,Amit,Hernandez,Human Resources,Senior,New York,40.7128,-74.006,2024-03-08,True
+USR-0201,Tanvi,Mehta,Sales,Director,New York,40.7128,-74.006,2023-05-10,True
+USR-0202,Sneha,Martinez,IT Operations,Junior,New York,40.7128,-74.006,2023-01-06,True
+USR-0203,Raj,Lee,Human Resources,Mid,São Paulo,-23.5505,-46.6333,2022-06-24,True
+USR-0204,Wei,Martinez,Legal,Director,Bangalore,12.9716,77.5946,2019-12-22,True
+USR-0205,Divya,Chakraborty,Sales,Senior,New York,40.7128,-74.006,2020-05-16,True
+USR-0206,Akash,Iyer,Engineering,Junior,New York,40.7128,-74.006,2023-04-28,True
+USR-0207,Wei,Davis,Human Resources,Director,São Paulo,-23.5505,-46.6333,2021-03-08,True
+USR-0208,Nikhil,Chen,Legal,Mid,Bangalore,12.9716,77.5946,2023-06-08,True
+USR-0209,Fatima,Joshi,Engineering,Mid,New York,40.7128,-74.006,2023-06-29,True
+USR-0210,Preeti,Kumar,Legal,Senior,Mumbai,19.076,72.8777,2018-04-03,True
+USR-0211,Lakshmi,Nakamura,Finance,Junior,London,51.5074,-0.1278,2018-10-01,True
+USR-0212,Eva,Rao,Sales,Senior,New York,40.7128,-74.006,2023-04-19,True
+USR-0213,Suresh,Gupta,IT Operations,Senior,London,51.5074,-0.1278,2023-06-26,True
+USR-0214,Kunal,Pillai,Engineering,Junior,Bangalore,12.9716,77.5946,2022-04-04,True
+USR-0215,Deepak,Shah,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2021-07-10,True
+USR-0216,Jennifer,Kim,Sales,Junior,Singapore,1.3521,103.8198,2020-09-30,True
+USR-0217,Gaurav,Dupont,IT Operations,Senior,Mumbai,19.076,72.8777,2019-08-18,True
+USR-0218,Naina,Sharma,IT Operations,Junior,Singapore,1.3521,103.8198,2023-11-04,True
+USR-0219,Ali,Anderson,Engineering,Mid,London,51.5074,-0.1278,2020-09-19,True
+USR-0220,Robert,Johnson,Engineering,Lead,São Paulo,-23.5505,-46.6333,2019-04-14,True
+USR-0221,Preeti,Reddy,Engineering,Junior,London,51.5074,-0.1278,2022-11-30,True
+USR-0222,Eva,Martin,IT Operations,Director,New York,40.7128,-74.006,2020-01-11,True
+USR-0223,Robert,Mueller,Finance,Junior,Bangalore,12.9716,77.5946,2021-12-08,True
+USR-0224,Shruti,Tanaka,Executive,Senior,Singapore,1.3521,103.8198,2022-01-28,True
+USR-0225,Pierre,Taylor,Finance,Lead,Mumbai,19.076,72.8777,2021-05-27,True
+USR-0226,Pierre,Chakraborty,Engineering,Mid,Bangalore,12.9716,77.5946,2018-06-17,True
+USR-0227,Omar,Johnson,Engineering,Junior,Mumbai,19.076,72.8777,2021-02-07,True
+USR-0228,Jessica,Bernard,Sales,Junior,London,51.5074,-0.1278,2020-11-16,True
+USR-0229,Layla,Reddy,Legal,Senior,New York,40.7128,-74.006,2021-09-14,True
+USR-0230,Simran,Moore,Engineering,Lead,London,51.5074,-0.1278,2019-08-11,True
+USR-0231,Pierre,Moore,Engineering,Lead,Mumbai,19.076,72.8777,2021-08-16,True
+USR-0232,Meera,Jones,Sales,Mid,New York,40.7128,-74.006,2022-06-22,True
+USR-0233,Akash,Lee,Engineering,Junior,Mumbai,19.076,72.8777,2020-03-17,True
+USR-0234,Aarav,Kim,Engineering,Lead,Bangalore,12.9716,77.5946,2019-12-10,True
+USR-0235,Fatima,Anderson,Marketing,Senior,New York,40.7128,-74.006,2023-05-14,True
+USR-0236,Akash,Miller,Human Resources,Mid,São Paulo,-23.5505,-46.6333,2024-10-22,True
+USR-0237,Pooja,Bernard,Sales,Senior,Singapore,1.3521,103.8198,2024-03-06,True
+USR-0238,Gaurav,Singh,IT Operations,Junior,Mumbai,19.076,72.8777,2021-11-06,True
+USR-0239,Kavya,Kumar,Engineering,Senior,Mumbai,19.076,72.8777,2024-07-16,True
+USR-0240,Riya,Williams,Human Resources,Mid,Bangalore,12.9716,77.5946,2018-03-31,True
+USR-0241,Gaurav,Davis,Legal,Junior,Mumbai,19.076,72.8777,2018-04-13,True
+USR-0242,Priya,Johnson,Engineering,Junior,São Paulo,-23.5505,-46.6333,2021-02-11,True
+USR-0243,Karan,Thomas,Human Resources,Junior,Bangalore,12.9716,77.5946,2018-05-08,True
+USR-0244,Maria,Jones,Engineering,Mid,Singapore,1.3521,103.8198,2018-06-01,True
+USR-0245,Sarah,Taylor,Sales,Junior,São Paulo,-23.5505,-46.6333,2020-01-26,True
+USR-0246,David,Nair,Finance,Mid,Bangalore,12.9716,77.5946,2018-01-05,True
+USR-0247,Tara,Reddy,Engineering,Lead,Bangalore,12.9716,77.5946,2018-01-04,True
+USR-0248,Naina,Iyer,Human Resources,Mid,Bangalore,12.9716,77.5946,2020-04-12,True
+USR-0249,Aarav,Iyer,Finance,Senior,London,51.5074,-0.1278,2023-10-05,True
+USR-0250,David,Rodriguez,Engineering,Junior,New York,40.7128,-74.006,2019-08-30,True
+USR-0251,Pierre,Gupta,Human Resources,Senior,London,51.5074,-0.1278,2019-07-25,True
+USR-0252,Nikhil,Moore,Finance,Lead,London,51.5074,-0.1278,2018-05-02,True
+USR-0253,Yuki,Dupont,Human Resources,Senior,Mumbai,19.076,72.8777,2019-01-12,True
+USR-0254,Akash,Verma,Engineering,Junior,Bangalore,12.9716,77.5946,2024-04-16,True
+USR-0255,Raj,Fischer,Engineering,Junior,Singapore,1.3521,103.8198,2018-03-20,True
+USR-0256,Jennifer,Tanaka,Engineering,Mid,London,51.5074,-0.1278,2019-08-28,True
+USR-0257,Sarah,Chen,Marketing,Mid,Singapore,1.3521,103.8198,2023-10-25,True
+USR-0258,Meera,Chakraborty,Engineering,Lead,New York,40.7128,-74.006,2022-03-28,True
+USR-0259,Pierre,Chakraborty,Engineering,Senior,São Paulo,-23.5505,-46.6333,2023-11-09,True
+USR-0260,Manish,Pillai,Engineering,Lead,New York,40.7128,-74.006,2021-02-10,True
+USR-0261,David,Patel,Marketing,Director,Bangalore,12.9716,77.5946,2020-06-22,True
+USR-0262,Pierre,Iyer,IT Operations,Junior,New York,40.7128,-74.006,2023-06-22,True
+USR-0263,Robert,Reddy,Marketing,Junior,New York,40.7128,-74.006,2020-11-01,True
+USR-0264,Pooja,Fischer,Engineering,Junior,São Paulo,-23.5505,-46.6333,2018-03-16,True
+USR-0265,Karan,Taylor,Finance,Junior,Singapore,1.3521,103.8198,2019-02-18,True
+USR-0266,Neha,Fischer,Sales,Senior,Mumbai,19.076,72.8777,2023-01-21,True
+USR-0267,Kenji,Bhat,Engineering,Lead,Bangalore,12.9716,77.5946,2022-01-24,True
+USR-0268,Siddharth,Agarwal,Engineering,Junior,Singapore,1.3521,103.8198,2022-09-29,True
+USR-0269,Aarav,Patel,Engineering,Mid,Bangalore,12.9716,77.5946,2024-10-15,True
+USR-0270,Jaya,Tanaka,Engineering,Junior,New York,40.7128,-74.006,2024-10-18,True
+USR-0271,David,Johnson,Marketing,Junior,New York,40.7128,-74.006,2024-02-22,True
+USR-0272,Riya,Joshi,IT Operations,Mid,Bangalore,12.9716,77.5946,2022-04-04,True
+USR-0273,Varun,Williams,Engineering,Junior,London,51.5074,-0.1278,2022-01-26,True
+USR-0274,Harsh,Jones,Engineering,Senior,São Paulo,-23.5505,-46.6333,2023-09-22,True
+USR-0275,Sakshi,Agarwal,Engineering,Mid,Bangalore,12.9716,77.5946,2019-08-02,True
+USR-0276,Jaya,Nair,IT Operations,Junior,New York,40.7128,-74.006,2022-03-07,True
+USR-0277,Harsh,Joshi,Marketing,Mid,Singapore,1.3521,103.8198,2022-08-22,True
+USR-0278,William,Pillai,Sales,Mid,Mumbai,19.076,72.8777,2023-03-12,True
+USR-0279,Deepak,Jones,Executive,Mid,São Paulo,-23.5505,-46.6333,2021-07-10,True
+USR-0280,Naina,Chen,Engineering,Senior,London,51.5074,-0.1278,2021-07-24,True
+USR-0281,Vikram,Fischer,Finance,Junior,Singapore,1.3521,103.8198,2024-02-03,True
+USR-0282,Emily,Mueller,Finance,Senior,London,51.5074,-0.1278,2019-01-09,True
+USR-0283,Aditya,Taylor,Legal,Junior,Singapore,1.3521,103.8198,2019-05-14,True
+USR-0284,Simran,Hernandez,IT Operations,Lead,Mumbai,19.076,72.8777,2019-06-15,True
+USR-0285,Chen,Gupta,Human Resources,Senior,New York,40.7128,-74.006,2024-01-05,True
+USR-0286,Michael,Rao,Finance,Mid,Bangalore,12.9716,77.5946,2023-01-29,True
+USR-0287,Naina,Chakraborty,Sales,Senior,São Paulo,-23.5505,-46.6333,2021-11-25,True
+USR-0288,Rohan,Rao,Engineering,Lead,Singapore,1.3521,103.8198,2023-12-04,True
+USR-0289,Ananya,Das,IT Operations,Junior,Bangalore,12.9716,77.5946,2019-05-26,True
+USR-0290,Preeti,Reddy,Sales,Junior,Mumbai,19.076,72.8777,2024-09-14,True
+USR-0291,Hans,Wang,Finance,Senior,São Paulo,-23.5505,-46.6333,2024-01-28,True
+USR-0292,Karan,Patel,Finance,Junior,London,51.5074,-0.1278,2022-03-02,True
+USR-0293,Harsh,Pillai,Marketing,Mid,Bangalore,12.9716,77.5946,2022-02-13,True
+USR-0294,Priya,Agarwal,Legal,Mid,Bangalore,12.9716,77.5946,2019-05-07,True
+USR-0295,Kenji,Nair,Finance,Mid,Singapore,1.3521,103.8198,2018-11-24,True
+USR-0296,Priya,Anderson,Engineering,Senior,Bangalore,12.9716,77.5946,2020-04-28,True
+USR-0297,Yuki,Fischer,Legal,Junior,Mumbai,19.076,72.8777,2018-09-05,True
+USR-0298,Layla,Johnson,Sales,Lead,London,51.5074,-0.1278,2019-11-27,True
+USR-0299,Michael,Rodriguez,Engineering,Junior,London,51.5074,-0.1278,2021-07-29,True
+USR-0300,Carlos,Mishra,Human Resources,Junior,Bangalore,12.9716,77.5946,2018-04-23,True
+USR-0301,Layla,Bhat,Human Resources,Director,Mumbai,19.076,72.8777,2022-06-20,True
+USR-0302,Preeti,Miller,Human Resources,Junior,Mumbai,19.076,72.8777,2019-09-24,True
+USR-0303,Tara,Smith,Engineering,Senior,Mumbai,19.076,72.8777,2024-01-01,True
+USR-0304,Michael,Dupont,IT Operations,Director,New York,40.7128,-74.006,2024-09-21,True
+USR-0305,Yuki,Martin,Legal,Junior,London,51.5074,-0.1278,2018-12-11,True
+USR-0306,Maria,Dupont,Engineering,Mid,London,51.5074,-0.1278,2018-08-31,True
+USR-0307,Tanvi,Brown,IT Operations,Mid,London,51.5074,-0.1278,2021-09-17,True
+USR-0308,Hans,Martinez,Engineering,Junior,London,51.5074,-0.1278,2019-02-05,True
+USR-0309,Sakshi,Anderson,IT Operations,Mid,New York,40.7128,-74.006,2023-01-12,True
+USR-0310,Wei,Garcia,Engineering,Mid,São Paulo,-23.5505,-46.6333,2020-10-09,True
+USR-0311,Gaurav,Chakraborty,Sales,Senior,Bangalore,12.9716,77.5946,2019-06-02,True
+USR-0312,Manish,Chakraborty,Legal,Junior,Mumbai,19.076,72.8777,2024-02-19,True
+USR-0313,Carlos,Agarwal,Engineering,Junior,Mumbai,19.076,72.8777,2023-10-18,True
+USR-0314,Michael,Dupont,Engineering,Mid,Bangalore,12.9716,77.5946,2021-01-29,True
+USR-0315,David,Nakamura,Engineering,Senior,Bangalore,12.9716,77.5946,2023-10-30,True
+USR-0316,Robert,Pillai,IT Operations,Junior,New York,40.7128,-74.006,2021-08-20,True
+USR-0317,William,Garcia,Engineering,Junior,Mumbai,19.076,72.8777,2019-02-08,True
+USR-0318,Nikhil,Kumar,Legal,Lead,Bangalore,12.9716,77.5946,2023-04-28,True
+USR-0319,Amit,Moore,Human Resources,Mid,London,51.5074,-0.1278,2021-08-17,True
+USR-0320,William,Nair,Marketing,Mid,London,51.5074,-0.1278,2018-11-26,True
+USR-0321,William,Chen,Engineering,Director,Bangalore,12.9716,77.5946,2021-04-20,True
+USR-0322,Meera,Dupont,Legal,Junior,London,51.5074,-0.1278,2021-10-18,True
+USR-0323,Claire,Mueller,Engineering,Junior,São Paulo,-23.5505,-46.6333,2018-03-17,True
+USR-0324,Pierre,Thomas,Engineering,Lead,Bangalore,12.9716,77.5946,2020-03-14,True
+USR-0325,Ali,Shah,Marketing,Mid,São Paulo,-23.5505,-46.6333,2020-09-28,True
+USR-0326,Tara,Moore,Marketing,Junior,São Paulo,-23.5505,-46.6333,2024-10-07,True
+USR-0327,Siddharth,Tanaka,IT Operations,Senior,London,51.5074,-0.1278,2021-03-17,True
+USR-0328,Carlos,Iyer,Engineering,Lead,Singapore,1.3521,103.8198,2020-05-03,True
+USR-0329,Yuki,Sharma,Engineering,Junior,Bangalore,12.9716,77.5946,2023-06-10,True
+USR-0330,Pallavi,Thomas,Marketing,Senior,New York,40.7128,-74.006,2023-06-08,True
+USR-0331,Isha,Anderson,Engineering,Lead,New York,40.7128,-74.006,2020-12-30,True
+USR-0332,Priya,Malhotra,Sales,Junior,New York,40.7128,-74.006,2024-10-19,True
+USR-0333,Varun,Mehta,Engineering,Junior,London,51.5074,-0.1278,2021-02-19,True
+USR-0334,Neha,Davis,Engineering,Junior,Singapore,1.3521,103.8198,2022-04-30,True
+USR-0335,Amit,Thomas,Finance,Lead,New York,40.7128,-74.006,2020-03-08,True
+USR-0336,Neha,Singh,Sales,Mid,Mumbai,19.076,72.8777,2022-07-08,True
+USR-0337,Pierre,Chen,Marketing,Mid,New York,40.7128,-74.006,2024-07-03,True
+USR-0338,Lakshmi,Garcia,Finance,Junior,Bangalore,12.9716,77.5946,2022-08-23,True
+USR-0339,Pooja,Miller,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2021-01-29,True
+USR-0340,Sneha,Moore,IT Operations,Senior,Mumbai,19.076,72.8777,2024-10-15,True
+USR-0341,Kenji,Kim,Marketing,Senior,Mumbai,19.076,72.8777,2020-01-27,True
+USR-0342,Aditya,Mueller,Legal,Mid,Singapore,1.3521,103.8198,2023-01-21,True
+USR-0343,Pierre,Joshi,Finance,Mid,Bangalore,12.9716,77.5946,2022-12-05,True
+USR-0344,Kenji,Martinez,Human Resources,Lead,Mumbai,19.076,72.8777,2020-11-14,True
+USR-0345,Deepak,Thomas,Sales,Junior,Singapore,1.3521,103.8198,2020-10-17,True
+USR-0346,Raj,Wang,Human Resources,Junior,Singapore,1.3521,103.8198,2018-08-18,True
+USR-0347,Jessica,Lee,Sales,Senior,Singapore,1.3521,103.8198,2022-07-16,True
+USR-0348,Wei,Jones,Engineering,Junior,Singapore,1.3521,103.8198,2019-05-10,True
+USR-0349,Pierre,Rodriguez,IT Operations,Lead,Singapore,1.3521,103.8198,2019-09-09,True
+USR-0350,Pooja,Singh,Sales,Junior,São Paulo,-23.5505,-46.6333,2019-11-19,True
+USR-0351,Ashley,Nakamura,Engineering,Junior,Mumbai,19.076,72.8777,2022-08-14,True
+USR-0352,Maria,Gupta,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2021-09-17,True
+USR-0353,Claire,Iyer,Sales,Director,New York,40.7128,-74.006,2022-03-06,True
+USR-0354,James,Garcia,Engineering,Mid,Bangalore,12.9716,77.5946,2020-03-12,True
+USR-0355,Aarav,Taylor,Legal,Mid,London,51.5074,-0.1278,2022-09-10,True
+USR-0356,Wei,Martin,Engineering,Mid,Singapore,1.3521,103.8198,2023-12-28,True
+USR-0357,William,Reddy,Marketing,Mid,Mumbai,19.076,72.8777,2024-05-28,True
+USR-0358,Priya,Wang,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2021-09-23,True
+USR-0359,Vikram,Martinez,Human Resources,Mid,Singapore,1.3521,103.8198,2020-04-15,True
+USR-0360,Dev,Chen,Engineering,Lead,São Paulo,-23.5505,-46.6333,2024-04-28,True
+USR-0361,Wei,Johnson,IT Operations,Director,Bangalore,12.9716,77.5946,2023-02-06,True
+USR-0362,Emily,Singh,IT Operations,Senior,Bangalore,12.9716,77.5946,2021-04-16,True
+USR-0363,Hans,Mishra,Human Resources,Junior,New York,40.7128,-74.006,2022-06-01,True
+USR-0364,Pierre,Kumar,Engineering,Junior,London,51.5074,-0.1278,2022-01-04,True
+USR-0365,Riya,Singh,Finance,Junior,New York,40.7128,-74.006,2023-08-03,True
+USR-0366,Ananya,Jones,IT Operations,Junior,London,51.5074,-0.1278,2018-01-19,True
+USR-0367,Yuki,Jones,Finance,Senior,Bangalore,12.9716,77.5946,2023-09-29,True
+USR-0368,Neha,Lee,Engineering,Senior,New York,40.7128,-74.006,2018-10-17,True
+USR-0369,Hans,Lee,Finance,Director,Mumbai,19.076,72.8777,2019-04-27,True
+USR-0370,Chen,Verma,Engineering,Mid,London,51.5074,-0.1278,2022-03-30,True
+USR-0371,Sarah,Bhat,Legal,Director,New York,40.7128,-74.006,2018-06-24,True
+USR-0372,Varun,Mueller,Engineering,Senior,Mumbai,19.076,72.8777,2019-11-08,True
+USR-0373,Tanvi,Iyer,IT Operations,Senior,London,51.5074,-0.1278,2018-10-07,True
+USR-0374,James,Taylor,IT Operations,Junior,Bangalore,12.9716,77.5946,2020-11-24,True
+USR-0375,Amit,Williams,Marketing,Mid,Mumbai,19.076,72.8777,2022-09-12,True
+USR-0376,Robert,Wang,Sales,Director,Bangalore,12.9716,77.5946,2024-11-03,True
+USR-0377,Jennifer,Verma,Human Resources,Junior,Singapore,1.3521,103.8198,2022-12-25,True
+USR-0378,Priya,Fischer,Legal,Junior,Mumbai,19.076,72.8777,2021-02-27,True
+USR-0379,Harsh,Tanaka,Finance,Junior,London,51.5074,-0.1278,2022-08-08,True
+USR-0380,Robert,Jones,Finance,Senior,Singapore,1.3521,103.8198,2023-09-12,True
+USR-0381,Pallavi,Iyer,IT Operations,Mid,London,51.5074,-0.1278,2020-03-14,True
+USR-0382,Layla,Bhat,Sales,Senior,Mumbai,19.076,72.8777,2021-05-13,True
+USR-0383,Nikhil,Shah,IT Operations,Junior,New York,40.7128,-74.006,2024-01-07,True
+USR-0384,Amit,Dupont,Engineering,Junior,Mumbai,19.076,72.8777,2021-08-27,True
+USR-0385,David,Brown,Engineering,Junior,Mumbai,19.076,72.8777,2018-01-02,True
+USR-0386,Lakshmi,Nakamura,Human Resources,Senior,Bangalore,12.9716,77.5946,2018-03-29,True
+USR-0387,Maria,Martinez,Sales,Senior,London,51.5074,-0.1278,2019-02-25,True
+USR-0388,Yuki,Davis,Engineering,Lead,Mumbai,19.076,72.8777,2023-08-20,True
+USR-0389,Varun,Malhotra,Marketing,Senior,Bangalore,12.9716,77.5946,2018-08-20,True
+USR-0390,Suresh,Mishra,Finance,Senior,New York,40.7128,-74.006,2019-10-06,True
+USR-0391,Kunal,Anderson,Sales,Mid,New York,40.7128,-74.006,2023-02-19,True
+USR-0392,Jennifer,Brown,Human Resources,Mid,London,51.5074,-0.1278,2019-07-02,True
+USR-0393,Akash,Mishra,Engineering,Senior,São Paulo,-23.5505,-46.6333,2018-10-25,True
+USR-0394,William,Smith,Engineering,Junior,Bangalore,12.9716,77.5946,2019-03-15,True
+USR-0395,Claire,Jones,IT Operations,Mid,Singapore,1.3521,103.8198,2024-10-11,True
+USR-0396,Hans,Martin,Engineering,Senior,Mumbai,19.076,72.8777,2021-01-26,True
+USR-0397,Sakshi,Dupont,Finance,Lead,São Paulo,-23.5505,-46.6333,2024-09-04,True
+USR-0398,Ashley,Nair,IT Operations,Junior,New York,40.7128,-74.006,2019-07-06,True
+USR-0399,Carlos,Mishra,Sales,Junior,Mumbai,19.076,72.8777,2023-01-11,True
+USR-0400,Aarav,Williams,Marketing,Mid,London,51.5074,-0.1278,2023-09-03,True
+USR-0401,Kunal,Kim,Sales,Junior,New York,40.7128,-74.006,2018-05-04,True
+USR-0402,Amit,Lee,Marketing,Mid,New York,40.7128,-74.006,2019-10-13,True
+USR-0403,Hans,Hernandez,Finance,Senior,Bangalore,12.9716,77.5946,2023-08-29,True
+USR-0404,Vikram,Johnson,Marketing,Mid,Singapore,1.3521,103.8198,2019-11-08,True
+USR-0405,Sarah,Mueller,Marketing,Junior,London,51.5074,-0.1278,2021-11-11,True
+USR-0406,Arjun,Martinez,Sales,Junior,London,51.5074,-0.1278,2018-01-03,True
+USR-0407,Fatima,Thomas,Engineering,Lead,Singapore,1.3521,103.8198,2022-06-04,True
+USR-0408,Tara,Verma,Engineering,Lead,Bangalore,12.9716,77.5946,2021-03-20,True
+USR-0409,Ashley,Miller,Human Resources,Lead,London,51.5074,-0.1278,2018-05-29,True
+USR-0410,Michael,Mishra,Engineering,Mid,London,51.5074,-0.1278,2019-05-04,True
+USR-0411,Akash,Davis,Sales,Junior,São Paulo,-23.5505,-46.6333,2018-09-05,True
+USR-0412,Gaurav,Hernandez,Engineering,Mid,New York,40.7128,-74.006,2019-03-17,True
+USR-0413,Karan,Mishra,Engineering,Lead,Mumbai,19.076,72.8777,2020-03-11,True
+USR-0414,William,Nair,Finance,Junior,New York,40.7128,-74.006,2020-06-12,True
+USR-0415,Nikhil,Verma,Engineering,Mid,London,51.5074,-0.1278,2019-05-29,True
+USR-0416,David,Joshi,IT Operations,Lead,Singapore,1.3521,103.8198,2018-09-07,True
+USR-0417,Deepak,Hernandez,Engineering,Junior,London,51.5074,-0.1278,2022-03-29,True
+USR-0418,Dev,Mishra,Engineering,Lead,São Paulo,-23.5505,-46.6333,2023-03-01,True
+USR-0419,Vikram,Mishra,IT Operations,Mid,Bangalore,12.9716,77.5946,2024-10-27,True
+USR-0420,Pallavi,Bernard,Engineering,Mid,Bangalore,12.9716,77.5946,2020-03-20,True
+USR-0421,Sakshi,Thomas,Legal,Mid,São Paulo,-23.5505,-46.6333,2023-07-09,True
+USR-0422,Aarav,Hernandez,Engineering,Director,Mumbai,19.076,72.8777,2021-05-31,True
+USR-0423,David,Agarwal,Human Resources,Director,São Paulo,-23.5505,-46.6333,2020-08-09,True
+USR-0424,Varun,Joshi,Finance,Mid,London,51.5074,-0.1278,2018-11-17,True
+USR-0425,Eva,Rodriguez,Engineering,Junior,São Paulo,-23.5505,-46.6333,2018-09-16,True
+USR-0426,Fatima,Tanaka,IT Operations,Mid,New York,40.7128,-74.006,2020-06-15,True
+USR-0427,Sarah,Rodriguez,Finance,Mid,Singapore,1.3521,103.8198,2022-05-02,True
+USR-0428,Ashley,Nakamura,Legal,Lead,Singapore,1.3521,103.8198,2020-09-05,True
+USR-0429,Eva,Chen,Finance,Mid,São Paulo,-23.5505,-46.6333,2021-11-20,True
+USR-0430,Emily,Rodriguez,Human Resources,Senior,London,51.5074,-0.1278,2021-10-17,True
+USR-0431,Vikram,Shah,Engineering,Junior,Bangalore,12.9716,77.5946,2020-08-04,True
+USR-0432,Michael,Bernard,Engineering,Junior,New York,40.7128,-74.006,2022-12-13,True
+USR-0433,Deepak,Reddy,Finance,Junior,Singapore,1.3521,103.8198,2021-11-07,True
+USR-0434,Claire,Sharma,Sales,Junior,New York,40.7128,-74.006,2023-08-29,True
+USR-0435,Jessica,Thomas,Legal,Mid,Bangalore,12.9716,77.5946,2022-07-31,True
+USR-0436,Naina,Davis,Engineering,Lead,São Paulo,-23.5505,-46.6333,2020-09-08,True
+USR-0437,Deepak,Pillai,IT Operations,Mid,São Paulo,-23.5505,-46.6333,2018-01-12,True
+USR-0438,Carlos,Dupont,Engineering,Senior,São Paulo,-23.5505,-46.6333,2021-11-07,True
+USR-0439,Ashley,Wang,Engineering,Senior,Bangalore,12.9716,77.5946,2023-11-01,True
+USR-0440,Jaya,Patel,Human Resources,Mid,London,51.5074,-0.1278,2018-01-14,True
+USR-0441,Arjun,Patel,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2024-01-06,True
+USR-0442,Lakshmi,Smith,Finance,Mid,Bangalore,12.9716,77.5946,2019-11-07,True
+USR-0443,James,Kim,Engineering,Senior,Bangalore,12.9716,77.5946,2021-05-26,True
+USR-0444,Siddharth,Wang,Marketing,Director,Bangalore,12.9716,77.5946,2024-08-05,True
+USR-0445,Chen,Nair,IT Operations,Junior,São Paulo,-23.5505,-46.6333,2022-01-25,True
+USR-0446,Jaya,Chen,IT Operations,Mid,Bangalore,12.9716,77.5946,2018-09-10,True
+USR-0447,Aditya,Nakamura,IT Operations,Mid,Mumbai,19.076,72.8777,2021-11-11,True
+USR-0448,Suresh,Wang,Executive,Mid,São Paulo,-23.5505,-46.6333,2020-11-28,True
+USR-0449,Naina,Agarwal,Finance,Mid,Bangalore,12.9716,77.5946,2018-10-23,True
+USR-0450,Varun,Rao,IT Operations,Senior,Bangalore,12.9716,77.5946,2019-12-12,True
+USR-0451,Raj,Patel,Engineering,Lead,Bangalore,12.9716,77.5946,2018-03-01,True
+USR-0452,Maria,Thomas,Human Resources,Mid,London,51.5074,-0.1278,2022-09-22,True
+USR-0453,Priya,Jones,Engineering,Senior,Bangalore,12.9716,77.5946,2020-07-30,True
+USR-0454,Kunal,Brown,Marketing,Junior,New York,40.7128,-74.006,2021-02-28,True
+USR-0455,Varun,Singh,Marketing,Junior,London,51.5074,-0.1278,2018-12-16,True
+USR-0456,Ashley,Reddy,Engineering,Junior,Mumbai,19.076,72.8777,2018-08-31,True
+USR-0457,Rahul,Hernandez,Legal,Mid,Mumbai,19.076,72.8777,2023-07-16,True
+USR-0458,Ali,Das,Legal,Junior,New York,40.7128,-74.006,2022-06-18,True
+USR-0459,Amit,Tanaka,IT Operations,Mid,London,51.5074,-0.1278,2020-12-08,True
+USR-0460,Sakshi,Nair,Finance,Junior,Mumbai,19.076,72.8777,2021-08-29,True
+USR-0461,Rahul,Nair,Executive,Director,New York,40.7128,-74.006,2018-04-11,True
+USR-0462,Simran,Iyer,Sales,Junior,New York,40.7128,-74.006,2024-03-07,True
+USR-0463,Fatima,Gupta,Engineering,Lead,Singapore,1.3521,103.8198,2023-09-25,True
+USR-0464,Robert,Singh,Engineering,Junior,Bangalore,12.9716,77.5946,2023-09-18,True
+USR-0465,Meera,Kim,Engineering,Mid,Bangalore,12.9716,77.5946,2024-04-08,True
+USR-0466,Chen,Mueller,Marketing,Mid,Singapore,1.3521,103.8198,2021-01-17,True
+USR-0467,Tanvi,Martin,Engineering,Director,Mumbai,19.076,72.8777,2020-02-16,True
+USR-0468,Claire,Anderson,Engineering,Junior,Mumbai,19.076,72.8777,2024-08-07,True
+USR-0469,Maria,Malhotra,Engineering,Lead,Bangalore,12.9716,77.5946,2022-11-05,True
+USR-0470,James,Das,IT Operations,Director,New York,40.7128,-74.006,2023-10-07,True
+USR-0471,Pierre,Das,Legal,Junior,São Paulo,-23.5505,-46.6333,2023-06-13,True
+USR-0472,Jaya,Chakraborty,Marketing,Mid,São Paulo,-23.5505,-46.6333,2024-02-26,True
+USR-0473,Layla,Nakamura,Legal,Senior,Singapore,1.3521,103.8198,2021-04-22,True
+USR-0474,Naina,Dupont,Human Resources,Mid,Mumbai,19.076,72.8777,2020-06-22,True
+USR-0475,Pooja,Nair,Finance,Junior,Singapore,1.3521,103.8198,2018-07-13,True
+USR-0476,Simran,Thomas,IT Operations,Mid,Mumbai,19.076,72.8777,2024-05-15,True
+USR-0477,James,Gupta,Marketing,Junior,Mumbai,19.076,72.8777,2019-01-29,True
+USR-0478,Ashley,Mishra,Engineering,Director,Singapore,1.3521,103.8198,2019-07-01,True
+USR-0479,Karan,Nakamura,Human Resources,Lead,São Paulo,-23.5505,-46.6333,2024-09-08,True
+USR-0480,Siddharth,Moore,Engineering,Junior,London,51.5074,-0.1278,2019-01-20,True
+USR-0481,Riya,Martin,Engineering,Junior,Bangalore,12.9716,77.5946,2021-11-22,True
+USR-0482,Vikram,Chakraborty,IT Operations,Mid,New York,40.7128,-74.006,2022-04-14,True
+USR-0483,Rahul,Joshi,Engineering,Senior,São Paulo,-23.5505,-46.6333,2022-03-25,True
+USR-0484,Raj,Dupont,IT Operations,Lead,Bangalore,12.9716,77.5946,2020-05-19,True
+USR-0485,Shruti,Miller,Engineering,Junior,London,51.5074,-0.1278,2020-12-30,True
+USR-0486,David,Hernandez,Legal,Mid,Mumbai,19.076,72.8777,2023-04-11,True
+USR-0487,Suresh,Bernard,Marketing,Junior,New York,40.7128,-74.006,2020-03-12,True
+USR-0488,Claire,Lee,Sales,Senior,Bangalore,12.9716,77.5946,2020-12-22,True
+USR-0489,Divya,Bhat,Engineering,Senior,São Paulo,-23.5505,-46.6333,2019-02-27,True
+USR-0490,Ashley,Verma,Legal,Junior,Singapore,1.3521,103.8198,2018-09-26,True
+USR-0491,Raj,Patel,Human Resources,Mid,Bangalore,12.9716,77.5946,2021-06-24,True
+USR-0492,Siddharth,Bernard,Human Resources,Director,Bangalore,12.9716,77.5946,2021-04-30,True
+USR-0493,Sneha,Brown,Human Resources,Mid,São Paulo,-23.5505,-46.6333,2018-06-17,True
+USR-0494,Emily,Miller,Marketing,Junior,Singapore,1.3521,103.8198,2022-05-14,True
+USR-0495,Neha,Kim,Engineering,Director,Bangalore,12.9716,77.5946,2021-03-18,True
+USR-0496,Manish,Sharma,IT Operations,Mid,Singapore,1.3521,103.8198,2018-05-31,True
+USR-0497,Hans,Malhotra,IT Operations,Mid,Singapore,1.3521,103.8198,2023-05-09,True
+USR-0498,Jennifer,Davis,Finance,Mid,Mumbai,19.076,72.8777,2023-11-11,True
+USR-0499,Claire,Jones,Sales,Junior,London,51.5074,-0.1278,2022-07-15,True

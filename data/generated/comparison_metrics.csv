@@ -1,0 +1,4 @@
+approach,precision,recall,f1_score,false_positive_rate,true_positives,false_positives,false_negatives,true_negatives
+rule_based,100.0,14.5,25.3,0.0,11.0,0.0,65.0,4924.0
+ml_only,21.0,85.5,33.7,5.0,65.0,245.0,11.0,4679.0
+sentinel_graph,32.5,89.5,47.7,2.9,68.0,141.0,8.0,4783.0

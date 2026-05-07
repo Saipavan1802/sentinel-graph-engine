@@ -1,0 +1,4 @@
+approach,can_score_new_users,detects_insider_threats,privacy_compliant,uses_relationships,explainable_decisions
+Rule-Based,❌ No,❌ No,❌ No,❌ No,✅ Rules
+ML-Only,❌ No,❌ No,❌ No,❌ No,❌ Black box
+Sentinel-Graph,✅ Yes (inductive GraphSAGE),✅ Yes (peer deviation),"✅ Yes (ε-DP, k-anonymity)",✅ Yes (knowledge graph),✅ Full breakdown
